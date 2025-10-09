@@ -71,7 +71,7 @@ Here, we only include the open-source benchmark dataset **DS-1000**. Due to the 
   pip install -r requirements.txt
 ## Usage
 
-1. Enter the **KG-Hopper** folder:
+1. Enter the **DomAgent** folder:
    ```bash
    cd DomAgent
    ```
