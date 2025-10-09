@@ -17,18 +17,20 @@ Here, we only include the open-source benchmark dataset **DS-1000**. Due to the 
 ├── case-base-tool
 │   ├── plain_text.json
 │   └── semantic_search.py
-├── evaluation
-│   ├── edit_ds1000.py
-│   ├── execution.py
-│   ├── run_dist_inference.py
-│   ├── run_inference.py
-│   ├── run_openai.py
-│   └── test_ds1000.py
 ├── kg-tool
 │   ├── DS-KG.ttl
 │   ├── kg_search_function.py
 │   ├── prompt_list.py
 │   └── utils.py
+├── evaluation
+│   ├── edit_ds1000.py
+│   ├── execution.py
+│   ├── extract_entity_from_query.py
+│   ├── infer_domagent.py
+│   ├── run_dist_inference.py
+│   ├── run_inference.py
+│   ├── run_openai.py
+│   └── test_ds1000.py
 ├── reward-remote
 │   └── reward_server.py
 └── scripts
