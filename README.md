@@ -86,7 +86,11 @@ Here, we only include the open-source benchmark dataset **DS-1000**. Due to the 
     ## Training
     bash scripts/reinforce_train.sh
     ```
-3. Evaluation：
+3. Inference:
+   ```bash
+    python evaluation/eval_search_online.py --gpu_id 0 --temp 0.0 --port 5004 --prompt_type v0 --src_file data/eval_set/bamboogle_500.jsonl --model_path the_path_to_model
+   ```
+4. Execute the generated code to obtain the result：
    ```bash
     python evaluation/test_ds1000.py
    ```
