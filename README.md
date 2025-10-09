@@ -90,7 +90,7 @@ Here, we only include the open-source benchmark dataset **DS-1000**. Due to the 
     ```
 3. Inference:
    ```bash
-    python evaluation/eval_search_online.py --gpu_id 0 --temp 0.0 --port 5004 --prompt_type v0 --src_file data/eval_set/bamboogle_500.jsonl --model_path the_path_to_model
+    python evaluation/infer_domagent.py --gpu_id 0 --temp 0.0 --port 5004 --prompt_type v0 --src_file data/eval_set/bamboogle_500.jsonl --model_path the_path_to_model
    ```
 4. Execute the generated code to obtain the result：
    ```bash
